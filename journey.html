@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Journey | THE PASSION</title>
+<style>
+    body {
+       background-image:
+    radial-gradient(
+        ellipse at 15% 20%,
+        rgba(74, 41, 53, 0.18),
+        transparent 45%
+    ),
+    radial-gradient(
+        ellipse at 85% 75%,
+        rgba(53, 27, 37, 0.22),
+        transparent 50%
+    ),
+    linear-gradient(
+        rgba(23, 22, 18, 0.55),
+        rgba(23, 22, 18, 0.75)
+    ),
+    url("Images/journey-background.jpeg");
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+background-repeat: no-repeat;
+        color: #F3EBDD;
+        font-family: Georgia, serif;
+        margin: 0;
+        text-align: center;
+    }
+    header {
+    padding: 110px 20px 70px;
+}
+header p:first-child {
+    color: #D6B77C;
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+header h1 {
+    margin-bottom: 20px;
+    text-shadow: 0 3px 20px rgba(0, 0, 0, 0.7);
+    letter-spacing: 7px;
+}
+header h1::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 1px;
+    background: #D6B77C;
+    margin: 15px auto 0;
+    box-shadow: 0 0 8px rgba(214, 183, 124, 0.4);
+}
+header p:last-child {
+    color: #C8BDAA;
+}
+    h1 {
+        color: #E5C58A;
+        font-size: 55px;
+        font-weight: normal;
+        letter-spacing: 5px;
+    }
+    .description {
+    color: #C8BDAA;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 25px auto;
+}
+.stations {
+    padding: 65px 8% 85px;
+    border-top: 1px solid rgba(214, 183, 124, 0.25);
+    border-bottom: 1px solid rgba(214, 183, 124, 0.25);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.stations h2 {
+    color: #D6B77C;
+    font-size: 14px;
+    letter-spacing: 5px;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+.stations h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+.stations h2::before,
+.stations h2::after {
+    content: "";
+    width: 55px;
+    height: 1px;
+    background: rgba(214, 183, 124, 0.55);
+}
+.station-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+.station-card {
+    display: block;
+    text-decoration: none;
+    color: #F3EBDD;
+    background: rgba(23, 22, 18, 0.72);
+    border: 1px solid rgba(214, 183, 124, 0.28);
+    border-left: 2px solid #D6B77C;
+    padding: 45px 35px;
+    text-align: left;
+    min-height: 130px;
+    transition: all 0.4s ease;
+    position: relative;
+}
+.station-card span {
+    color: #D6B77C;
+    font-size: 10px;
+    letter-spacing: 5px;
+    opacity: 0.85;
+    text-transform: uppercase;
+}
+.station-card h3 {
+    font-size: 22px;
+    font-weight: normal;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    margin: 25px 0 15px;
+    color: #F3EBDD;
+}
+.station-card p {
+    color: #C0AE91;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin-top: 12px;
+}
+.station-card:hover {
+    background: rgba(214, 183, 124, 0.07);
+    border-color: rgba(214, 183, 124, 0.65);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+@media (max-width: 650px) {
+    .station-grid {
+        grid-template-columns: 1fr;
+    }
+    header h1 {
+        font-size: 36px;
+    }
+    .station-card {
+        padding: 30px 25px;
+    }
+}
+.back-home {
+    display: inline-block;
+    color: #D6B77C;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 45px;
+    transition: 0.3s;
+}
+.back-home:hover {
+    color: #F3EBDD;
+}
+</style>
+<link rel="stylesheet" href="effects.css">
+</head>
+<body>
+    <header>
+    <p>THE PASSION</p>
+    <h1>The FOURTEEN STATIONS</h1>
+    <p>A journey through love, sacrifice, and redemption.</p>
+<p class="description">
+    Explore fourteen moments from the Passion of Jesus Christ,
+    each accompanied by a song and its own reflection.
+</p>
+</header>
+<a href="index.html" class="back-home">← RETURN TO THE BEGINNING</a>
+<a href="credits.html" class="back-home">
+     CREDITS & ACKNOWLEDGEMENTS →
+</a>
+<section class="stations">
+    <h2>THE FOURTEEN STATIONS</h2>
+    <div class="station-grid">
+  <a href="stations/station-1.html" class="station-card">
+        <span>STATION I</span>
+    <h3>Jesus Is Condemned to Death</h3>
+    <p>UGH! — BTS</p>
+</a>
+<a href="stations/station-2.html" class="station-card">
+    <span>STATION II</span>
+    <h3>Jesus Carries His Cross</h3>
+    <p>ON — BTS</p>
+</a>
+<a href="stations/station-3.html" class="station-card">
+    <span>STATION III</span>
+    <h3>Jesus Falls the First Time</h3>
+    <p>Blue & Grey — BTS</p>
+</a>
+<a href="stations/station-4.html" class="station-card">
+    <span>STATION IV</span>
+    <h3>Jesus Meets His Afflicted Mother</h3>
+    <p>MAMA — J-hope</p>
+</a>
+<a href="stations/station-5.html" class="station-card">
+    <span>STATION V</span>
+    <h3>Simon Helps Jesus Carry His Cross</h3>
+    <p>People Pt.2 — Agust D ft. IU</p>
+</a>
+<a href="stations/station-6.html" class="station-card">
+    <span>STATION VI</span>
+    <h3>Veronica Wipes the Face of Jesus</h3>
+    <p>Still With You — Jungkook</p>
+</a>
+<a href="stations/station-7.html" class="station-card">
+    <span>STATION VII</span>
+    <h3>Jesus Falls a Second Time</h3>
+    <p>Not Today — BTS</p>
+</a>
+<a href="stations/station-8.html" class="station-card">
+    <span>STATION VIII</span>
+    <h3>Jesus Speaks to the Holy Women</h3>
+    <p>Answer: Love Myself — BTS</p>
+</a>
+<a href="stations/station-9.html" class="station-card">
+    <span>STATION IX</span>
+    <h3>Jesus Falls the Third Time</h3>
+    <p>Skipping Stones — TXT</p>
+</a>
+<a href="stations/station-10.html" class="station-card">
+    <span>STATION X</span>
+    <h3>Jesus Is Stripped of His Garments</h3>
+    <p>Black Swan — BTS</p>
+</a>
+<a href="stations/station-11.html" class="station-card">
+    <span>STATION XI</span>
+    <h3>Jesus Is Nailed to the Cross</h3>
+    <p>Louder Than Bombs — BTS</p>
+</a>
+<a href="stations/station-12.html" class="station-card">
+    <span>STATION XII</span>
+    <h3>Jesus Dies on the Cross</h3>
+    <p>The Truth Untold — BTS ft. Steve Aoki</p>
+</a>
+<a href="stations/station-13.html" class="station-card">
+    <span>STATION XIII</span>
+    <h3>Jesus Is Taken Down From the Cross</h3>
+    <p>Spring Day — BTS</p>
+</a>
+<a href="stations/station-14.html" class="station-card">
+    <span>STATION XIV</span>
+    <h3>Jesus Is Laid in the Tomb</h3>
+    <p>Firework — &TEAM</p>
+</a>
+    </div>
+</section>
+<div class="ambient-control">
+    <button id="ambientButton"></button>
+</div>
+<audio id="ambientAudio" loop>
+    <source src="ambient-piano.mp3" type="audio/mpeg">
+</audio>
+<script src="ambient.js"></script>
+</body>
+</html>

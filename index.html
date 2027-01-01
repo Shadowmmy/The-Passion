@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>THE PASSION</title>
+<style>
+body {
+    background-color: #171612;
+background-image: 
+    linear-gradient(
+        rgba(15, 12, 10, 0.50),
+        rgba(15, 12, 10, 0.65)
+    ),
+    url("Images/hero-background.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #F3EBDD;
+    font-family: Georgia, serif;
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
+}
+h1 {
+    color: #E5C58A;
+    font-size: 88px;
+    font-weight: normal;
+    letter-spacing: 16px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-shadow: 0 4px 25px rgba(0, 0, 0, 0.8);
+}
+p{
+    text-align: center;
+}
+.intro {
+    color: #D6B77C;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-top: 40px;
+}
+.subtitle {
+    color: #F3EBDD;
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+.divider {
+    width: 80px;
+    height: 1px;
+    background-color: #D6B77C;
+    margin: 25px auto;
+}
+button {
+    background-color: rgba(20, 15, 10, 0.25);
+    color: #F0D5A0;
+    border: 1px solid #E5C58A;
+    padding: 16px 42px;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-top: 40px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+button:hover {
+    background-color: #E5C58A;
+    color: #171612;
+}
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    box-sizing: border-box;
+}
+</style>
+<link rel="stylesheet" href="effects.css">
+</head>
+<body>
+<main class="hero">
+    <p class="intro">AN INTERACTIVE JOURNEY</p>
+<h1>THE PASSION</h1>
+<div class="divider"></div>
+<p class="subtitle">A Journey Through The Fourteen Stations Of The Cross.</p>
+<div class="ambient-control">
+    <button id="ambientButton">♫ PLAY AMBIENCE</button>
+</div>
+
+<audio id="ambientAudio" loop>
+    <source src="../ambient-piano.mp3" type="audio/mpeg">
+</audio>
+<a href="journey.html">
+    <button>ENTER THE JOURNEY</button>
+</a>
+<a href="credits.html" class="back-home">
+      <button>CREDITS & ACKNOWLEDGEMENTS →</button>
+</a>
+</main>
+<script src="../ambient.js"></script>
+</body>
+</html>
