@@ -1,17 +1,16 @@
-
 const audio = document.getElementById("ambientAudio");
 const button = document.getElementById("ambientButton");
 
 if (audio && button) {
+    const PLAY_LABEL = "♫ PLAY AMBIENCE";
+    const PAUSE_LABEL = "♫ PAUSE AMBIENCE";
 
-    // Update button text
     function updateButton() {
         button.textContent = audio.paused
-            ? "♫ PLAY AMBIENCE"
-            : "♫ PAUSE AMBIENCE";
+            ? PLAY_LABEL
+            : PAUSE_LABEL;
     }
 
-    // Play and pause
     button.addEventListener("click", async () => {
         if (audio.paused) {
             try {
@@ -32,16 +31,34 @@ if (audio && button) {
     audio.addEventListener("play", updateButton);
     audio.addEventListener("pause", updateButton);
 
-    // Remember playback position
-    const savedTime = sessionStorage.getItem("ambientTime");
+    updateButton();
 
-    if (savedTime) {
-        audio.addEventListener("loadedmetadata", () => {
-            audio.currentTime = Number(savedTime);
-        }, { once: true });
-    }
+    const savedTime = Number(
+        sessionStorage.getItem("ambientTime") || 0
+    );
 
-    window.addEventListener("beforeunload", () => {
-        sessionStorage.setItem("ambientTime", audio.currentTime);
+    const shouldResume =
+        sessionStorage.getItem("ambientPlaying") === "true";
+
+    audio.addEventListener("loadedmetadata", async () => {
+        if (savedTime > 0 && savedTime < audio.duration) {
+            audio.currentTime = savedTime;
+        }
+
+        if (shouldResume) {
+            try {
+                await audio.play();
+            } catch (error) {
+                console.info("Click required to resume audio:", error);
+            }
+        }
+    }, { once: true });
+
+    window.addEventListener("pagehide", () => {
+        sessionStorage.setItem("ambientTime", audio.currentTime || 0);
+        sessionStorage.setItem(
+            "ambientPlaying",
+            String(!audio.paused)
+        );
     });
 }
